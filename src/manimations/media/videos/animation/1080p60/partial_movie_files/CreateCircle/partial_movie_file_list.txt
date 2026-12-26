@@ -1,0 +1,2 @@
+# This file records the segment order used by Manim.
+file 'file:c:/Users/nykol/manimations/src/manimations/media/videos/animation/1080p60/partial_movie_files/CreateCircle/7e29174fa396afb42fb39fc8d473e1aca388dc0718bdab2479209c7979c29a75.mp4'
