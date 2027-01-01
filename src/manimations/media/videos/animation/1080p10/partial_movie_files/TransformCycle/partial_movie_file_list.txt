@@ -1,0 +1,8 @@
+# This file records the segment order used by Manim.
+file 'file:c:/Users/nykol/manimations/src/manimations/media/videos/animation/1080p10/partial_movie_files/TransformCycle/8fd6e82d8c20c39b4fb56bd2710d03b292a06dd2f5d9cef930c95b5d71af666d.mp4'
+file 'file:c:/Users/nykol/manimations/src/manimations/media/videos/animation/1080p10/partial_movie_files/TransformCycle/3dae5ccfbbaf43bc2b3122d86543741a4ba7196e1134e024e8be4c7dadc8f45c.mp4'
+file 'file:c:/Users/nykol/manimations/src/manimations/media/videos/animation/1080p10/partial_movie_files/TransformCycle/9ebb031023c053639d9ada30fa286cb73b331e0bf41a8d766f19aa3056b6c7a5.mp4'
+file 'file:c:/Users/nykol/manimations/src/manimations/media/videos/animation/1080p10/partial_movie_files/TransformCycle/7c4e142d20ee79a131079e7dfac511fc4725a57e05d190ef1ff9cf0f973e90a8.mp4'
+file 'file:c:/Users/nykol/manimations/src/manimations/media/videos/animation/1080p10/partial_movie_files/TransformCycle/a66b9510316583a26131eda1213a668c683efd818d3cb6fb1840206460956d38.mp4'
+file 'file:c:/Users/nykol/manimations/src/manimations/media/videos/animation/1080p10/partial_movie_files/TransformCycle/e53058a3ca678665d5eebe6dfe4ab52af495e9ca30a6f2047bb00abadd7e7179.mp4'
+file 'file:c:/Users/nykol/manimations/src/manimations/media/videos/animation/1080p10/partial_movie_files/TransformCycle/af83c10af08a1360493ea30f47b61b0c3069811f08e50b26a155610457f7227b.mp4'
